@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<notifications>
+                
+    
+    
+    
+    <notification>
+                                
+        
+        
+        <id>1</id>
+                                
+        
+        
+        <user_id>2</user_id>
+                                
+        
+        
+        <message>New bid received for project: E-Commerce Website</message>
+                                
+        
+        
+        <is_read>false</is_read>
+                                
+        
+        
+        <created_at>2026-05-02 10:34:37.684</created_at>
+                            
+    
+    
+    </notification>
+            
+    
+    
+    <notification>
+                        
+        
+        <id>2</id>
+                        
+        
+        <user_id>2</user_id>
+                        
+        
+        <message>You have a new message from swapanthibv</message>
+                        
+        
+        <is_read>false</is_read>
+                        
+        
+        <created_at>2026-05-02 10:34:46.711</created_at>
+                    
+    
+    </notification>
+        
+    
+    <notification>
+                
+        <id>3</id>
+                
+        <user_id>1</user_id>
+                
+        <message>You have a new message from Innominds</message>
+                
+        <is_read>false</is_read>
+                
+        <created_at>2026-05-02 10:35:48.686</created_at>
+            
+    </notification>
+    
+    <notification>
+        <id>4</id>
+        <user_id>1</user_id>
+        <message>Your bid for 'E-Commerce Website' was ACCEPTED!</message>
+        <is_read>false</is_read>
+        <created_at>2026-05-02 10:36:04.09</created_at>
+    </notification>
+</notifications>

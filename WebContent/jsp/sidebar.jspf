@@ -1,0 +1,33 @@
+<%@ page import="com.marketplace.model.User" %>
+<%
+    User user = (User) session.getAttribute("user");
+    if (user == null) {
+        response.sendRedirect("login.jsp");
+        return;
+    }
+%>
+<aside class="sidebar">
+    <div style="margin-bottom: 3rem;">
+        <h2 style="background: linear-gradient(to right, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 1.5rem; font-weight: 700;">Marketplace</h2>
+    </div>
+    
+    <nav style="display: flex; flex-direction: column; gap: 0.5rem;">
+        <% if ("CLIENT".equals(user.getRole())) { %>
+            <a href="client_dashboard.jsp" class="btn btn-outline" style="justify-content: flex-start; border: none;">Dashboard</a>
+            <a href="post_project.jsp" class="btn btn-outline" style="justify-content: flex-start; border: none;">Post Project</a>
+        <% } else { %>
+            <a href="freelancer_dashboard.jsp" class="btn btn-outline" style="justify-content: flex-start; border: none;">Dashboard</a>
+            <a href="project?action=listOpen" class="btn btn-outline" style="justify-content: flex-start; border: none;">Browse Projects</a>
+        <% } %>
+        <a href="chat_list.jsp" class="btn btn-outline" style="justify-content: flex-start; border: none;">Messages</a>
+        <a href="notifications" class="btn btn-outline" style="justify-content: flex-start; border: none;">Notifications</a>
+        <a href="profile.jsp" class="btn btn-outline" style="justify-content: flex-start; border: none;">Profile</a>
+        <a href="auth?action=logout" class="btn btn-outline" style="justify-content: flex-start; border: none; color: var(--error);">Logout</a>
+    </nav>
+
+    <div style="margin-top: auto; padding-top: 2rem; border-top: 1px solid var(--border);">
+        <p style="font-size: 0.75rem; color: var(--text-muted);">Logged in as</p>
+        <p style="font-weight: 600;"><%= user.getUsername() %></p>
+        <p style="font-size: 0.875rem; color: var(--primary);">Trust Score: <%= String.format("%.1f", user.getTrustScore()) %></p>
+    </div>
+</aside>

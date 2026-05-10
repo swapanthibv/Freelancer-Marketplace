@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<users>
+                
+    
+    
+    
+    <user>
+                                
+        
+        
+        <id>1</id>
+                                
+        
+        
+        <username>swapanthibv</username>
+                                
+        
+        
+        <password>swapanthi</password>
+                                
+        
+        
+        <email>swapanthibv@gmail.com</email>
+                                
+        
+        
+        <role>FREELANCER</role>
+                                
+        
+        
+        <trust_score>5.0</trust_score>
+                                
+        
+        
+        <skills/>
+                                
+        
+        
+        <company_info/>
+                                
+        
+        
+        <created_at>2026-05-02 10:26:08.924</created_at>
+                            
+    
+    
+    </user>
+            
+    
+    
+    <user>
+                        
+        
+        <id>2</id>
+                        
+        
+        <username>Innominds</username>
+                        
+        
+        <password>innominds</password>
+                        
+        
+        <email>hr@innominds.in</email>
+                        
+        
+        <role>CLIENT</role>
+                        
+        
+        <trust_score>5.0</trust_score>
+                        
+        
+        <skills/>
+                        
+        
+        <company_info/>
+                        
+        
+        <created_at>2026-05-02 10:30:32.409</created_at>
+                    
+    
+    </user>
+        
+    
+    <user>
+                
+        <id>3</id>
+                
+        <username>bvedasi</username>
+                
+        <password>vedasi123</password>
+                
+        <email>bvedasichowdary@gmail.com</email>
+                
+        <role>FREELANCER</role>
+                
+        <trust_score>5.0</trust_score>
+                
+        <skills/>
+                
+        <company_info/>
+                
+        <created_at>2026-05-02 10:59:02.167</created_at>
+            
+    </user>
+    
+    <user>
+        <id>4</id>
+        <username>vedasi</username>
+        <password>123456</password>
+        <email>23071a1203@vnrvjiet.in</email>
+        <role>CLIENT</role>
+        <trust_score>5.0</trust_score>
+        <skills/>
+        <company_info/>
+        <created_at>2026-05-02 11:02:28.694</created_at>
+    </user>
+</users>

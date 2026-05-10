@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<messages>
+        
+    
+    <message_item>
+                
+        <id>1</id>
+                
+        <sender_id>1</sender_id>
+                
+        <receiver_id>2</receiver_id>
+                
+        <text>hi</text>
+                
+        <timestamp>2026-05-02 10:34:46.697</timestamp>
+            
+    </message_item>
+    
+    <message_item>
+        <id>2</id>
+        <sender_id>2</sender_id>
+        <receiver_id>1</receiver_id>
+        <text>hi</text>
+        <timestamp>2026-05-02 10:35:48.671</timestamp>
+    </message_item>
+</messages>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<bids>
+        
+    
+    <bid>
+                
+        <id>1</id>
+                
+        <project_id>1</project_id>
+                
+        <freelancer_id>1</freelancer_id>
+                
+        <proposal>Hello,&#13;
+&#13;
+Iâ&#128;&#153;m interested in your project and would love to help build a clean, responsive, and efficient web solution for you. I have experience developing web applications with features like user authentication, dashboards, and smooth UI/UX.&#13;
+&#13;
+I focus on writing clean code, ensuring good performance, and delivering on time. Iâ&#128;&#153;m also open to feedback and can suggest improvements to enhance your project.&#13;
+&#13;
+Letâ&#128;&#153;s discuss your requirements and get started.&#13;
+&#13;
+Yours sincerely,&#13;
+Swapanthi&#13;
+</proposal>
+                
+        <amount>100.0</amount>
+                
+        <timeline>35</timeline>
+                
+        <status>ACCEPTED</status>
+                
+        <created_at>2026-05-02 10:34:37.666</created_at>
+            
+    </bid>
+    
+</bids>
